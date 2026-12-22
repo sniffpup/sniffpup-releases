@@ -1,0 +1,24 @@
+Copyright (c) 2026 Ember and Saru LLC. All rights reserved. Redistribution permitted for official packages such as Flathub.
+
+SPDX-License-Identifier: LicenseRef-proprietary
+
+1. Ownership. SniffPup and all of its files, including the application,
+   artwork, icons, templates, and documentation, are proprietary to
+   Ember and Saru LLC.
+
+2. Use. You may download and install official SniffPup packages and use
+   them for personal or commercial purposes.
+
+3. Redistribution. You may redistribute unmodified official SniffPup
+   release packages, such as the .deb package and the Flatpak distributed
+   via Flathub.
+
+4. Restrictions. This license does not grant permission to modify, sell,
+   sublicense, or relicense SniffPup or any of its files.
+
+5. No warranty. SniffPup is provided "as is", without warranty of any
+   kind, express or implied, including but not limited to the warranties
+   of merchantability, fitness for a particular purpose, and
+   non-infringement. In no event shall Ember and Saru LLC be liable for
+   any claim, damages, or other liability arising from, out of, or in
+   connection with SniffPup or its use.
